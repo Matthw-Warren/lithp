@@ -1,0 +1,6 @@
+# dune init proj Lithp
+# OCAMLPARAM: unset
+# Shared cache: enabled-except-user-rules
+# Shared cache location: /home/matthew/.cache/dune/db
+# Workspace root: /home/matthew/Lithp/Lithp
+# Auto-detected concurrency: 16
