@@ -1,0 +1,4 @@
+(lang dune 3.20)
+(name Lithp)
+(sections (lib .) (bin ../../bin) (doc ../../doc/Lithp))
+(files (lib (META dune-package opam)) (bin (Lithp)) (doc (README.md)))

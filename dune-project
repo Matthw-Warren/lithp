@@ -13,7 +13,7 @@
 
 (license LICENSE)
 
-(documentation )
+(documentation None)
 
 (package
  (name Lithp)

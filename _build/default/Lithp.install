@@ -1,0 +1,11 @@
+lib: [
+  "_build/install/default/lib/Lithp/META"
+  "_build/install/default/lib/Lithp/dune-package"
+  "_build/install/default/lib/Lithp/opam"
+]
+bin: [
+  "_build/install/default/bin/Lithp"
+]
+doc: [
+  "_build/install/default/doc/Lithp/README.md"
+]
